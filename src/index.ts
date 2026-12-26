@@ -148,7 +148,7 @@ function parseExtraDates(extra: string): Array<{ start: Date; end: Date }> {
     const ranges: Array<{ start: Date; end: Date }> = [];
 
     // Split by common separators
-    const parts = extra.split(/\s+(?:und|,)\s+/).filter(p => p.trim());
+    const parts = extra.split(/\s*,\s*|\s+und\s+/).filter(p => p.trim());
 
     for (const part of parts) {
         const trimmed = part.trim();

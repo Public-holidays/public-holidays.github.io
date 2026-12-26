@@ -555,7 +555,7 @@
         herbst: { start: "26.10.2026", end: "30.10.2026", extra: "31.10.2026" },
         weihnachten: { start: "23.12.2026", end: "09.01.2027" },
         winter: null,
-        ostern: { start: "25.03.2027", end: "03.04.2027", extra: "30.03.2027" },
+        ostern: { start: "25.03.2027", end: "25.03.2027", extra: "30.03.2027-03.04.2027" },
         pfingsten: { start: "18.05.2027", end: "29.05.2027" },
         sommer: { start: "29.07.2027", end: "11.09.2027" }
       },
@@ -808,6 +808,136 @@
         ostern: { start: "03.04.2028", end: "15.04.2028" },
         pfingsten: { start: "26.05.2028", end: "26.05.2028" },
         sommer: { start: "22.07.2028", end: "01.09.2028" }
+      }
+    },
+    "2028/2029": {
+      "Baden-W\xFCrttemberg": {
+        herbst: { start: "30.10.2028", end: "03.11.2028" },
+        weihnachten: { start: "23.12.2028", end: "05.01.2029" },
+        winter: null,
+        ostern: { start: "26.03.2029", end: "07.04.2029" },
+        pfingsten: { start: "22.05.2029", end: "01.06.2029" },
+        sommer: { start: "26.07.2029", end: "08.09.2029" }
+      },
+      "Bayern": {
+        herbst: { start: "30.10.2028", end: "03.11.2028" },
+        weihnachten: { start: "23.12.2028", end: "05.01.2029" },
+        winter: { start: "12.02.2029", end: "16.02.2029" },
+        ostern: { start: "26.03.2029", end: "06.04.2029" },
+        pfingsten: { start: "22.05.2029", end: "01.06.2029" },
+        sommer: { start: "30.07.2029", end: "10.09.2029" }
+      },
+      "Berlin": {
+        herbst: { start: "02.10.2028", end: "14.10.2028" },
+        weihnachten: { start: "22.12.2028", end: "02.01.2029" },
+        winter: { start: "29.01.2029", end: "03.02.2029", extra: "09.03.2029" },
+        ostern: { start: "26.03.2029", end: "06.04.2029", extra: "30.04.2029" },
+        pfingsten: { start: "11.05.2029", end: "11.05.2029", extra: "22.05.2029-25.05.2029" },
+        sommer: { start: "01.07.2029", end: "11.08.2029" }
+      },
+      "Brandenburg": {
+        herbst: { start: "02.10.2028", end: "14.10.2028" },
+        weihnachten: { start: "22.12.2028", end: "02.01.2029" },
+        winter: { start: "29.01.2029", end: "03.02.2029" },
+        ostern: { start: "26.03.2029", end: "06.04.2029" },
+        pfingsten: { start: "22.05.2029", end: "22.05.2029" },
+        sommer: { start: "28.06.2029", end: "11.08.2029" }
+      },
+      "Bremen": {
+        herbst: { start: "23.10.2028", end: "04.11.2028", extra: "02.10.2028" },
+        weihnachten: { start: "27.12.2028", end: "06.01.2029" },
+        winter: { start: "01.02.2029", end: "02.02.2029" },
+        ostern: { start: "19.03.2029", end: "03.04.2029", extra: "30.04.2029" },
+        pfingsten: { start: "11.05.2029", end: "11.05.2029", extra: "22.05.2029" },
+        sommer: { start: "19.07.2029", end: "29.08.2029" }
+      },
+      "Hamburg": {
+        herbst: { start: "02.10.2028", end: "13.10.2028", extra: "30.10.2028" },
+        weihnachten: { start: "18.12.2028", end: "29.12.2028" },
+        winter: { start: "02.02.2029", end: "02.02.2029" },
+        ostern: { start: "05.03.2029", end: "16.03.2029" },
+        pfingsten: { start: "11.05.2029", end: "18.05.2029" },
+        sommer: { start: "02.07.2029", end: "10.08.2029" }
+      },
+      "Hessen": {
+        herbst: { start: "09.10.2028", end: "20.10.2028" },
+        weihnachten: { start: "27.12.2028", end: "12.01.2029" },
+        winter: null,
+        ostern: { start: "29.03.2029", end: "13.04.2029" },
+        pfingsten: null,
+        sommer: { start: "16.07.2029", end: "24.08.2029" }
+      },
+      "Mecklenburg-Vorpommern": {
+        herbst: { start: "23.10.2028", end: "28.10.2028", extra: "02.10.2028, 30.10.2028" },
+        weihnachten: { start: "22.12.2028", end: "02.01.2029" },
+        winter: { start: "05.02.2029", end: "16.02.2029" },
+        ostern: { start: "28.03.2029", end: "06.04.2029", extra: "09.03.2029, 30.04.2029" },
+        pfingsten: { start: "18.05.2029", end: "22.05.2029", extra: "11.05.2029" },
+        sommer: { start: "18.06.2029", end: "28.07.2029" }
+      },
+      "Niedersachsen": {
+        herbst: { start: "23.10.2028", end: "04.11.2028", extra: "02.10.2028" },
+        weihnachten: { start: "27.12.2028", end: "06.01.2029" },
+        winter: { start: "01.02.2029", end: "02.02.2029" },
+        ostern: { start: "19.03.2029", end: "03.04.2029", extra: "30.04.2029" },
+        pfingsten: { start: "11.05.2029", end: "11.05.2029", extra: "22.05.2029" },
+        sommer: { start: "19.07.2029", end: "29.08.2029" }
+      },
+      "Nordrhein-Westfalen": {
+        herbst: { start: "23.10.2028", end: "04.11.2028" },
+        weihnachten: { start: "21.12.2028", end: "05.01.2029" },
+        winter: null,
+        ostern: { start: "26.03.2029", end: "07.04.2029" },
+        pfingsten: { start: "22.05.2029", end: "22.05.2029" },
+        sommer: { start: "02.07.2029", end: "14.08.2029" }
+      },
+      "Rheinland-Pfalz": {
+        herbst: { start: "09.10.2028", end: "20.10.2028" },
+        weihnachten: { start: "21.12.2028", end: "08.01.2029" },
+        winter: null,
+        ostern: { start: "26.03.2029", end: "06.04.2029" },
+        pfingsten: null,
+        sommer: { start: "16.07.2029", end: "24.08.2029" }
+      },
+      "Saarland": {
+        herbst: { start: "09.10.2028", end: "20.10.2028" },
+        weihnachten: { start: "20.12.2028", end: "02.01.2029" },
+        winter: { start: "12.02.2029", end: "16.02.2029" },
+        ostern: { start: "26.03.2029", end: "06.04.2029" },
+        pfingsten: { start: "22.05.2029", end: "25.05.2029" },
+        sommer: { start: "16.07.2029", end: "24.08.2029" }
+      },
+      "Sachsen": {
+        herbst: { start: "23.10.2028", end: "03.11.2028" },
+        weihnachten: { start: "23.12.2028", end: "03.01.2029" },
+        winter: { start: "05.02.2029", end: "16.02.2029" },
+        ostern: { start: "29.03.2029", end: "06.04.2029" },
+        pfingsten: { start: "11.05.2029", end: "11.05.2029", extra: "19.05.2029-22.05.2029" },
+        sommer: { start: "21.07.2029", end: "31.08.2029" }
+      },
+      "Sachsen-Anhalt": {
+        herbst: { start: "30.10.2028", end: "03.11.2028", extra: "02.10.2028" },
+        weihnachten: { start: "21.12.2028", end: "02.01.2029" },
+        winter: { start: "05.02.2029", end: "10.02.2029" },
+        ostern: { start: "26.03.2029", end: "31.03.2029" },
+        pfingsten: { start: "11.05.2029", end: "25.05.2029", extra: "30.04.2029" },
+        sommer: { start: "21.07.2029", end: "31.08.2029" }
+      },
+      "Schleswig-Holstein": {
+        herbst: { start: "16.10.2028", end: "30.10.2028" },
+        weihnachten: { start: "21.12.2028", end: "05.01.2029" },
+        winter: null,
+        ostern: { start: "23.03.2029", end: "06.04.2029" },
+        pfingsten: { start: "11.05.2029", end: "11.05.2029" },
+        sommer: { start: "23.06.2029", end: "03.08.2029" }
+      },
+      "Th\xFCringen": {
+        herbst: { start: "23.10.2028", end: "03.11.2028" },
+        weihnachten: { start: "23.12.2028", end: "05.01.2029" },
+        winter: { start: "12.02.2029", end: "17.02.2029" },
+        ostern: { start: "26.03.2029", end: "07.04.2029" },
+        pfingsten: { start: "11.05.2029", end: "11.05.2029" },
+        sommer: { start: "21.07.2029", end: "31.08.2029" }
       }
     }
   };
