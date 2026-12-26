@@ -4,7 +4,7 @@
  * Main entry point for holiday calendar generator
  */
 
-import {IcsGenerator} from './generators/IcsGenerator.js';
+import {IcsGenerator, LOOKBACK_YEARS} from './generators/IcsGenerator.js';
 import {austrianHolidays, AustrianRegion, austrianRegions} from './data/austrianHolidays.js';
 import {getGermanHolidaysForVariant, germanCalenderVariants, parseGermanDate} from './data/germanHolidays.js';
 import {getSwissHolidaysForCanton, getSwissNationalHolidays, swissCantons} from './data/swissHolidays.js';
@@ -31,7 +31,7 @@ async function generateAustrianCalendars() {
 
     const currentYear = new Date().getFullYear();
 
-    // Generate rolling calendar (previous year + 5 years)
+    // Generate rolling calendar (past years + 5 years)
     await IcsGenerator.generateRollingCalendar(
         austrianHolidays,
         {
@@ -97,10 +97,10 @@ async function generateSchoolHolidays() {
     for (const region of austrianRegions) {
         const allPeriods = [];
 
-        // Generate for previous year, current year and next 5 years. Breaks are
-        // listed under the year they start in, so the previous year is needed
+        // Generate for past years, current year and next 5 years. Breaks are
+        // listed under the year they start in, so past years are needed
         // to keep the Christmas break that runs into January.
-        for (let year = currentYear - 1; year <= currentYear + 5; year++) {
+        for (let year = currentYear - LOOKBACK_YEARS; year <= currentYear + 5; year++) {
             const yearHolidays = getSchoolHolidays(year, region as AustrianRegion);
             allPeriods.push(...yearHolidays);
         }

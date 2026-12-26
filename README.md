@@ -7,7 +7,7 @@ TypeScript/Node.js based generator for public holiday calendars (ICS files) for 
 - ✅ **Austrian public holidays** (13 national holidays)
 - ✅ **German public holidays** (by Bundesland - all 16 states)
 - ✅ **Austrian school holidays** (by Bundesland - all 9 regions)
-- 📅 Rolling calendars (previous year + 5 years)
+- 📅 Rolling calendars (two previous years + 5 years)
 - 📅 Individual year calendars
 - 🔄 Automatic monthly regeneration via GitHub Actions
 - 🎯 Custom UIDs for reliable calendar syncing
@@ -67,7 +67,7 @@ npm run dev
 ## 📦 Output
 
 Generated ICS files are saved to:
-- `holidays/output/austrian_holidays.ics` - Rolling calendar (previous year + 5 years)
+- `holidays/output/austrian_holidays.ics` - Rolling calendar (two previous years + 5 years)
 - `holidays/output/austrian_holidays_YYYY.ics` - Individual years (2025-2027)
 - `holidays/output/german_holidays_[state].ics` - German state calendars (16 files)
 - `holidays/output/school/school_holidays_[region].ics` - School holidays (9 files)

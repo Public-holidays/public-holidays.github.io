@@ -29,7 +29,7 @@ https://public-holidays.github.io/holidays/output/austrian_holidays.ics
 
 ## 🎒 School Holidays (Schulferien) by Bundesland
 
-Includes semester breaks and summer holidays for each state (previous year, current year + next 5 years).
+Includes semester breaks and summer holidays for each state (two previous years, current year + next 5 years).
 
 ### Eastern Austria
 - **[Burgenland](https://public-holidays.github.io/holidays/output/school/school_holidays_burgenland.ics)**

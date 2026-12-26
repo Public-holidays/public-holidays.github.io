@@ -7,6 +7,27 @@ import {writeFile, mkdir} from 'fs/promises';
 import {dirname} from 'path';
 import {Holiday, HolidayDefinition, CalendarConfig} from '../types/Holiday.js';
 
+/**
+ * Number of past years kept in the rolling calendars. Calendar apps mirror the
+ * subscribed file, so events that drop out of it vanish from users' calendars.
+ */
+export const LOOKBACK_YEARS = 2;
+
+/**
+ * Fixed DTSTAMP for all events. Using the generation time would change every
+ * event on every run, even when no holiday changed.
+ * Given as a UTC epoch value so the output does not depend on the timezone of
+ * the machine running the generator.
+ */
+const FIXED_TIMESTAMP = Date.UTC(2025, 0, 1);
+
+/** Country names as used in "Gesetzlicher Feiertag in ...", by country code */
+const COUNTRY_NAMES: Record<string, string> = {
+    AT: 'Österreich',
+    DE: 'Deutschland',
+    CH: 'der Schweiz',
+};
+
 export class IcsGenerator {
     /**
      * Convert Date to DateArray format required by ics library
@@ -42,12 +63,12 @@ export class IcsGenerator {
         let description = `${def.nameEN} - Gesetzlicher Feiertag in ${country}`;
 
         if (def.wikipediaDE || def.wikipediaEN) {
-            description += '\\n\\nLearn more:';
+            description += '\n\nLearn more:';
             if (def.wikipediaDE) {
-                description += `\\n🇩🇪 ${def.wikipediaDE}`;
+                description += `\n🇩🇪 ${def.wikipediaDE}`;
             }
             if (def.wikipediaEN) {
-                description += `\\n🇬🇧 ${def.wikipediaEN}`;
+                description += `\n🇬🇧 ${def.wikipediaEN}`;
             }
         }
         return description;
@@ -105,6 +126,7 @@ export class IcsGenerator {
                 productId: config.productId,
                 calName: config.calendarName,
                 duration: {days: 1},
+                timestamp: FIXED_TIMESTAMP,
                 uid: this.generateUid(holiday.date, `${holiday.title}-${config.country}`, "public-holidays.github.io"),
             }));
 
@@ -142,6 +164,7 @@ export class IcsGenerator {
                     transp: 'TRANSPARENT',
                     productId: config.productId,
                     calName: config.calendarName,
+                    timestamp: FIXED_TIMESTAMP,
                     uid: this.generateUid(period.startDate, `${period.title}-${config.country}`, "public-holidays.github.io"),
                 };
             });
@@ -175,9 +198,9 @@ export class IcsGenerator {
     }
 
     /**
-     * Generate multi-year rolling calendar: previous year through current year + 4.
-     * The previous year is included so that a regeneration in January does not
-     * remove last year's holidays from subscribed calendars.
+     * Generate multi-year rolling calendar: LOOKBACK_YEARS past years through
+     * current year + 4. Past years are included so that a regeneration in January
+     * does not remove earlier holidays from subscribed calendars.
      */
     static async generateRollingCalendar(
         definitions: HolidayDefinition[],
@@ -187,8 +210,8 @@ export class IcsGenerator {
     ): Promise<void> {
         const allHolidays: Holiday[] = [];
 
-        for (let year = currentYear - 1; year <= (currentYear + 4); year++) {
-            const yearHolidays = this.generateHolidaysForYear(definitions, year, 'Deutschland');
+        for (let year = currentYear - LOOKBACK_YEARS; year <= (currentYear + 4); year++) {
+            const yearHolidays = this.generateHolidaysForYear(definitions, year, COUNTRY_NAMES[config.country] ?? config.country);
             allHolidays.push(...yearHolidays);
         }
 
