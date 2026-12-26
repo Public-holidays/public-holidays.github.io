@@ -2,6 +2,8 @@
 
 TypeScript/Node.js based generator for public holiday calendars (ICS files) for Austria and Germany.
 
+🌐 **Website:** https://public-holidays.github.io/
+
 ## 🚀 Features
 
 - ✅ **Austrian public holidays** (13 national holidays)
