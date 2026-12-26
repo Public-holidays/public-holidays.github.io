@@ -175,17 +175,19 @@ export class IcsGenerator {
     }
 
     /**
-     * Generate multi-year rolling calendar
+     * Generate multi-year rolling calendar: previous year through current year + 4.
+     * The previous year is included so that a regeneration in January does not
+     * remove last year's holidays from subscribed calendars.
      */
     static async generateRollingCalendar(
         definitions: HolidayDefinition[],
         config: CalendarConfig,
         outputPath: string,
-        startYear: number
+        currentYear: number
     ): Promise<void> {
         const allHolidays: Holiday[] = [];
 
-        for (let year = startYear; year <= (startYear + 4); year++) {
+        for (let year = currentYear - 1; year <= (currentYear + 4); year++) {
             const yearHolidays = this.generateHolidaysForYear(definitions, year, 'Deutschland');
             allHolidays.push(...yearHolidays);
         }

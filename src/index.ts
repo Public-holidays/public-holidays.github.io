@@ -31,7 +31,7 @@ async function generateAustrianCalendars() {
 
     const currentYear = new Date().getFullYear();
 
-    // Generate rolling calendar (5 years)
+    // Generate rolling calendar (previous year + 5 years)
     await IcsGenerator.generateRollingCalendar(
         austrianHolidays,
         {
@@ -97,8 +97,10 @@ async function generateSchoolHolidays() {
     for (const region of austrianRegions) {
         const allPeriods = [];
 
-        // Generate for current year and next 5 years
-        for (let year = currentYear; year <= currentYear + 5; year++) {
+        // Generate for previous year, current year and next 5 years. Breaks are
+        // listed under the year they start in, so the previous year is needed
+        // to keep the Christmas break that runs into January.
+        for (let year = currentYear - 1; year <= currentYear + 5; year++) {
             const yearHolidays = getSchoolHolidays(year, region as AustrianRegion);
             allPeriods.push(...yearHolidays);
         }
