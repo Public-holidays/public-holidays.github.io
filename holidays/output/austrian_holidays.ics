@@ -6,162 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:Österreichische Feiertage
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:20240101-neujahr-at@public-holidays.github.io
-SUMMARY:Neujahr
-DTSTAMP:20250101T000000Z
-DTSTART;VALUE=DATE:20240101
-DESCRIPTION:New Year's Day - Gesetzlicher Feiertag in Österreich\n\nLearn m
-	ore:\n🇩🇪 https://de.wikipedia.org/wiki/Neujahr\n🇬🇧 https://en.wikipedia.org/
-	wiki/New_Year%27s_Day
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-TRANSP:TRANSPARENT
-DURATION:P1DT
-END:VEVENT
-BEGIN:VEVENT
-UID:20240106-heilige-drei-konige-at@public-holidays.github.io
-SUMMARY:Heilige Drei Könige
-DTSTAMP:20250101T000000Z
-DTSTART;VALUE=DATE:20240106
-DESCRIPTION:Epiphany - Gesetzlicher Feiertag in Österreich\n\nLearn more:\n
-	🇩🇪 https://de.wikipedia.org/wiki/Erscheinung_des_Herrn\n🇬🇧 https://en.wikipe
-	dia.org/wiki/Epiphany_(holiday)
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-TRANSP:TRANSPARENT
-DURATION:P1DT
-END:VEVENT
-BEGIN:VEVENT
-UID:20240401-ostermontag-at@public-holidays.github.io
-SUMMARY:Ostermontag
-DTSTAMP:20250101T000000Z
-DTSTART;VALUE=DATE:20240401
-DESCRIPTION:Easter Monday - Gesetzlicher Feiertag in Österreich\n\nLearn mo
-	re:\n🇩🇪 https://de.wikipedia.org/wiki/Ostermontag\n🇬🇧 https://en.wikipedia.o
-	rg/wiki/Easter_Monday
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-TRANSP:TRANSPARENT
-DURATION:P1DT
-END:VEVENT
-BEGIN:VEVENT
-UID:20240501-tag-der-arbeit-at@public-holidays.github.io
-SUMMARY:Tag der Arbeit
-DTSTAMP:20250101T000000Z
-DTSTART;VALUE=DATE:20240501
-DESCRIPTION:Labour Day - Gesetzlicher Feiertag in Österreich\n\nLearn more:
-	\n🇩🇪 https://de.wikipedia.org/wiki/Tag_der_Arbeit\n🇬🇧 https://en.wikipedia.o
-	rg/wiki/International_Workers%27_Day
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-TRANSP:TRANSPARENT
-DURATION:P1DT
-END:VEVENT
-BEGIN:VEVENT
-UID:20240509-christi-himmelfahrt-at@public-holidays.github.io
-SUMMARY:Christi Himmelfahrt
-DTSTAMP:20250101T000000Z
-DTSTART;VALUE=DATE:20240509
-DESCRIPTION:Ascension Day - Gesetzlicher Feiertag in Österreich\n\nLearn mo
-	re:\n🇩🇪 https://de.wikipedia.org/wiki/Christi_Himmelfahrt\n🇬🇧 https://en.wik
-	ipedia.org/wiki/Feast_of_the_Ascension
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-TRANSP:TRANSPARENT
-DURATION:P1DT
-END:VEVENT
-BEGIN:VEVENT
-UID:20240520-pfingstmontag-at@public-holidays.github.io
-SUMMARY:Pfingstmontag
-DTSTAMP:20250101T000000Z
-DTSTART;VALUE=DATE:20240520
-DESCRIPTION:Whit Monday - Gesetzlicher Feiertag in Österreich\n\nLearn more
-	:\n🇩🇪 https://de.wikipedia.org/wiki/Pfingstmontag\n🇬🇧 https://en.wikipedia.o
-	rg/wiki/Whit_Monday
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-TRANSP:TRANSPARENT
-DURATION:P1DT
-END:VEVENT
-BEGIN:VEVENT
-UID:20240530-fronleichnam-at@public-holidays.github.io
-SUMMARY:Fronleichnam
-DTSTAMP:20250101T000000Z
-DTSTART;VALUE=DATE:20240530
-DESCRIPTION:Corpus Christi - Gesetzlicher Feiertag in Österreich\n\nLearn m
-	ore:\n🇩🇪 https://de.wikipedia.org/wiki/Fronleichnam\n🇬🇧 https://en.wikipedia
-	.org/wiki/Corpus_Christi_(feast)
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-TRANSP:TRANSPARENT
-DURATION:P1DT
-END:VEVENT
-BEGIN:VEVENT
-UID:20240815-maria-himmelfahrt-at@public-holidays.github.io
-SUMMARY:Mariä Himmelfahrt
-DTSTAMP:20250101T000000Z
-DTSTART;VALUE=DATE:20240815
-DESCRIPTION:Assumption of Mary - Gesetzlicher Feiertag in Österreich\n\nLea
-	rn more:\n🇩🇪 https://de.wikipedia.org/wiki/Mari%C3%A4_Aufnahme_in_den_Himme
-	l\n🇬🇧 https://en.wikipedia.org/wiki/Assumption_of_Mary
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-TRANSP:TRANSPARENT
-DURATION:P1DT
-END:VEVENT
-BEGIN:VEVENT
-UID:20241026-nationalfeiertag-at@public-holidays.github.io
-SUMMARY:Nationalfeiertag
-DTSTAMP:20250101T000000Z
-DTSTART;VALUE=DATE:20241026
-DESCRIPTION:National Day - Gesetzlicher Feiertag in Österreich\n\nLearn mor
-	e:\n🇩🇪 https://de.wikipedia.org/wiki/Nationalfeiertag_(%C3%96sterreich)\n🇬🇧 
-	https://en.wikipedia.org/wiki/National_Day_(Austria)
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-TRANSP:TRANSPARENT
-DURATION:P1DT
-END:VEVENT
-BEGIN:VEVENT
-UID:20241101-allerheiligen-at@public-holidays.github.io
-SUMMARY:Allerheiligen
-DTSTAMP:20250101T000000Z
-DTSTART;VALUE=DATE:20241101
-DESCRIPTION:All Saints' Day - Gesetzlicher Feiertag in Österreich\n\nLearn 
-	more:\n🇩🇪 https://de.wikipedia.org/wiki/Allerheiligen\n🇬🇧 https://en.wikiped
-	ia.org/wiki/All_Saints%27_Day
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-TRANSP:TRANSPARENT
-DURATION:P1DT
-END:VEVENT
-BEGIN:VEVENT
-UID:20241208-maria-empfangnis-at@public-holidays.github.io
-SUMMARY:Mariä Empfängnis
-DTSTAMP:20250101T000000Z
-DTSTART;VALUE=DATE:20241208
-DESCRIPTION:Immaculate Conception - Gesetzlicher Feiertag in Österreich\n\n
-	Learn more:\n🇩🇪 https://de.wikipedia.org/wiki/Mariä_Empfängnis\n🇬🇧 https://e
-	n.wikipedia.org/wiki/Feast_of_the_Immaculate_Conception
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-TRANSP:TRANSPARENT
-DURATION:P1DT
-END:VEVENT
-BEGIN:VEVENT
-UID:20241225-christtag-at@public-holidays.github.io
-SUMMARY:Christtag
-DTSTAMP:20250101T000000Z
-DTSTART;VALUE=DATE:20241225
-DESCRIPTION:Christmas Day - Gesetzlicher Feiertag in Österreich\n\nLearn mo
-	re:\n🇩🇪 https://de.wikipedia.org/wiki/Weihnachten\n🇬🇧 https://en.wikipedia.o
-	rg/wiki/Christmas
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-TRANSP:TRANSPARENT
-DURATION:P1DT
-END:VEVENT
-BEGIN:VEVENT
-UID:20241226-stefanitag-at@public-holidays.github.io
-SUMMARY:Stefanitag
-DTSTAMP:20250101T000000Z
-DTSTART;VALUE=DATE:20241226
-DESCRIPTION:St. Stephen's Day - Gesetzlicher Feiertag in Österreich\n\nLear
-	n more:\n🇩🇪 https://de.wikipedia.org/wiki/Stephanstag\n🇬🇧 https://en.wikiped
-	ia.org/wiki/St._Stephen%27s_Day
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-TRANSP:TRANSPARENT
-DURATION:P1DT
-END:VEVENT
-BEGIN:VEVENT
 UID:20250101-neujahr-at@public-holidays.github.io
 SUMMARY:Neujahr
 DTSTAMP:20250101T000000Z
@@ -1090,6 +934,162 @@ UID:20301226-stefanitag-at@public-holidays.github.io
 SUMMARY:Stefanitag
 DTSTAMP:20250101T000000Z
 DTSTART;VALUE=DATE:20301226
+DESCRIPTION:St. Stephen's Day - Gesetzlicher Feiertag in Österreich\n\nLear
+	n more:\n🇩🇪 https://de.wikipedia.org/wiki/Stephanstag\n🇬🇧 https://en.wikiped
+	ia.org/wiki/St._Stephen%27s_Day
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+TRANSP:TRANSPARENT
+DURATION:P1DT
+END:VEVENT
+BEGIN:VEVENT
+UID:20310101-neujahr-at@public-holidays.github.io
+SUMMARY:Neujahr
+DTSTAMP:20250101T000000Z
+DTSTART;VALUE=DATE:20310101
+DESCRIPTION:New Year's Day - Gesetzlicher Feiertag in Österreich\n\nLearn m
+	ore:\n🇩🇪 https://de.wikipedia.org/wiki/Neujahr\n🇬🇧 https://en.wikipedia.org/
+	wiki/New_Year%27s_Day
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+TRANSP:TRANSPARENT
+DURATION:P1DT
+END:VEVENT
+BEGIN:VEVENT
+UID:20310106-heilige-drei-konige-at@public-holidays.github.io
+SUMMARY:Heilige Drei Könige
+DTSTAMP:20250101T000000Z
+DTSTART;VALUE=DATE:20310106
+DESCRIPTION:Epiphany - Gesetzlicher Feiertag in Österreich\n\nLearn more:\n
+	🇩🇪 https://de.wikipedia.org/wiki/Erscheinung_des_Herrn\n🇬🇧 https://en.wikipe
+	dia.org/wiki/Epiphany_(holiday)
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+TRANSP:TRANSPARENT
+DURATION:P1DT
+END:VEVENT
+BEGIN:VEVENT
+UID:20310414-ostermontag-at@public-holidays.github.io
+SUMMARY:Ostermontag
+DTSTAMP:20250101T000000Z
+DTSTART;VALUE=DATE:20310414
+DESCRIPTION:Easter Monday - Gesetzlicher Feiertag in Österreich\n\nLearn mo
+	re:\n🇩🇪 https://de.wikipedia.org/wiki/Ostermontag\n🇬🇧 https://en.wikipedia.o
+	rg/wiki/Easter_Monday
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+TRANSP:TRANSPARENT
+DURATION:P1DT
+END:VEVENT
+BEGIN:VEVENT
+UID:20310501-tag-der-arbeit-at@public-holidays.github.io
+SUMMARY:Tag der Arbeit
+DTSTAMP:20250101T000000Z
+DTSTART;VALUE=DATE:20310501
+DESCRIPTION:Labour Day - Gesetzlicher Feiertag in Österreich\n\nLearn more:
+	\n🇩🇪 https://de.wikipedia.org/wiki/Tag_der_Arbeit\n🇬🇧 https://en.wikipedia.o
+	rg/wiki/International_Workers%27_Day
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+TRANSP:TRANSPARENT
+DURATION:P1DT
+END:VEVENT
+BEGIN:VEVENT
+UID:20310522-christi-himmelfahrt-at@public-holidays.github.io
+SUMMARY:Christi Himmelfahrt
+DTSTAMP:20250101T000000Z
+DTSTART;VALUE=DATE:20310522
+DESCRIPTION:Ascension Day - Gesetzlicher Feiertag in Österreich\n\nLearn mo
+	re:\n🇩🇪 https://de.wikipedia.org/wiki/Christi_Himmelfahrt\n🇬🇧 https://en.wik
+	ipedia.org/wiki/Feast_of_the_Ascension
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+TRANSP:TRANSPARENT
+DURATION:P1DT
+END:VEVENT
+BEGIN:VEVENT
+UID:20310602-pfingstmontag-at@public-holidays.github.io
+SUMMARY:Pfingstmontag
+DTSTAMP:20250101T000000Z
+DTSTART;VALUE=DATE:20310602
+DESCRIPTION:Whit Monday - Gesetzlicher Feiertag in Österreich\n\nLearn more
+	:\n🇩🇪 https://de.wikipedia.org/wiki/Pfingstmontag\n🇬🇧 https://en.wikipedia.o
+	rg/wiki/Whit_Monday
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+TRANSP:TRANSPARENT
+DURATION:P1DT
+END:VEVENT
+BEGIN:VEVENT
+UID:20310612-fronleichnam-at@public-holidays.github.io
+SUMMARY:Fronleichnam
+DTSTAMP:20250101T000000Z
+DTSTART;VALUE=DATE:20310612
+DESCRIPTION:Corpus Christi - Gesetzlicher Feiertag in Österreich\n\nLearn m
+	ore:\n🇩🇪 https://de.wikipedia.org/wiki/Fronleichnam\n🇬🇧 https://en.wikipedia
+	.org/wiki/Corpus_Christi_(feast)
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+TRANSP:TRANSPARENT
+DURATION:P1DT
+END:VEVENT
+BEGIN:VEVENT
+UID:20310815-maria-himmelfahrt-at@public-holidays.github.io
+SUMMARY:Mariä Himmelfahrt
+DTSTAMP:20250101T000000Z
+DTSTART;VALUE=DATE:20310815
+DESCRIPTION:Assumption of Mary - Gesetzlicher Feiertag in Österreich\n\nLea
+	rn more:\n🇩🇪 https://de.wikipedia.org/wiki/Mari%C3%A4_Aufnahme_in_den_Himme
+	l\n🇬🇧 https://en.wikipedia.org/wiki/Assumption_of_Mary
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+TRANSP:TRANSPARENT
+DURATION:P1DT
+END:VEVENT
+BEGIN:VEVENT
+UID:20311026-nationalfeiertag-at@public-holidays.github.io
+SUMMARY:Nationalfeiertag
+DTSTAMP:20250101T000000Z
+DTSTART;VALUE=DATE:20311026
+DESCRIPTION:National Day - Gesetzlicher Feiertag in Österreich\n\nLearn mor
+	e:\n🇩🇪 https://de.wikipedia.org/wiki/Nationalfeiertag_(%C3%96sterreich)\n🇬🇧 
+	https://en.wikipedia.org/wiki/National_Day_(Austria)
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+TRANSP:TRANSPARENT
+DURATION:P1DT
+END:VEVENT
+BEGIN:VEVENT
+UID:20311101-allerheiligen-at@public-holidays.github.io
+SUMMARY:Allerheiligen
+DTSTAMP:20250101T000000Z
+DTSTART;VALUE=DATE:20311101
+DESCRIPTION:All Saints' Day - Gesetzlicher Feiertag in Österreich\n\nLearn 
+	more:\n🇩🇪 https://de.wikipedia.org/wiki/Allerheiligen\n🇬🇧 https://en.wikiped
+	ia.org/wiki/All_Saints%27_Day
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+TRANSP:TRANSPARENT
+DURATION:P1DT
+END:VEVENT
+BEGIN:VEVENT
+UID:20311208-maria-empfangnis-at@public-holidays.github.io
+SUMMARY:Mariä Empfängnis
+DTSTAMP:20250101T000000Z
+DTSTART;VALUE=DATE:20311208
+DESCRIPTION:Immaculate Conception - Gesetzlicher Feiertag in Österreich\n\n
+	Learn more:\n🇩🇪 https://de.wikipedia.org/wiki/Mariä_Empfängnis\n🇬🇧 https://e
+	n.wikipedia.org/wiki/Feast_of_the_Immaculate_Conception
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+TRANSP:TRANSPARENT
+DURATION:P1DT
+END:VEVENT
+BEGIN:VEVENT
+UID:20311225-christtag-at@public-holidays.github.io
+SUMMARY:Christtag
+DTSTAMP:20250101T000000Z
+DTSTART;VALUE=DATE:20311225
+DESCRIPTION:Christmas Day - Gesetzlicher Feiertag in Österreich\n\nLearn mo
+	re:\n🇩🇪 https://de.wikipedia.org/wiki/Weihnachten\n🇬🇧 https://en.wikipedia.o
+	rg/wiki/Christmas
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+TRANSP:TRANSPARENT
+DURATION:P1DT
+END:VEVENT
+BEGIN:VEVENT
+UID:20311226-stefanitag-at@public-holidays.github.io
+SUMMARY:Stefanitag
+DTSTAMP:20250101T000000Z
+DTSTART;VALUE=DATE:20311226
 DESCRIPTION:St. Stephen's Day - Gesetzlicher Feiertag in Österreich\n\nLear
 	n more:\n🇩🇪 https://de.wikipedia.org/wiki/Stephanstag\n🇬🇧 https://en.wikiped
 	ia.org/wiki/St._Stephen%27s_Day

@@ -6,138 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:Deutsche Feiertage - Mecklenburg-Vorpommern
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:20240101-neujahr-de@public-holidays.github.io
-SUMMARY:Neujahr
-DTSTAMP:20250101T000000Z
-DTSTART;VALUE=DATE:20240101
-DESCRIPTION:New Year's Day - Gesetzlicher Feiertag in Deutschland\n\nLearn 
-	more:\n🇩🇪 https://de.wikipedia.org/wiki/Neujahr\n🇬🇧 https://en.wikipedia.org
-	/wiki/New_Year%27s_Day
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-TRANSP:TRANSPARENT
-DURATION:P1DT
-END:VEVENT
-BEGIN:VEVENT
-UID:20240308-internationaler-frauentag-de@public-holidays.github.io
-SUMMARY:Internationaler Frauentag
-DTSTAMP:20250101T000000Z
-DTSTART;VALUE=DATE:20240308
-DESCRIPTION:International Women's Day - Gesetzlicher Feiertag in Deutschlan
-	d\n\nLearn more:\n🇩🇪 https://de.wikipedia.org/wiki/Internationaler_Frauenta
-	g\n🇬🇧 https://en.wikipedia.org/wiki/International_Women%27s_Day
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-TRANSP:TRANSPARENT
-DURATION:P1DT
-END:VEVENT
-BEGIN:VEVENT
-UID:20240329-karfreitag-de@public-holidays.github.io
-SUMMARY:Karfreitag
-DTSTAMP:20250101T000000Z
-DTSTART;VALUE=DATE:20240329
-DESCRIPTION:Good Friday - Gesetzlicher Feiertag in Deutschland\n\nLearn mor
-	e:\n🇩🇪 https://de.wikipedia.org/wiki/Karfreitag\n🇬🇧 https://en.wikipedia.org
-	/wiki/Good_Friday
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-TRANSP:TRANSPARENT
-DURATION:P1DT
-END:VEVENT
-BEGIN:VEVENT
-UID:20240401-ostermontag-de@public-holidays.github.io
-SUMMARY:Ostermontag
-DTSTAMP:20250101T000000Z
-DTSTART;VALUE=DATE:20240401
-DESCRIPTION:Easter Monday - Gesetzlicher Feiertag in Deutschland\n\nLearn m
-	ore:\n🇩🇪 https://de.wikipedia.org/wiki/Ostermontag\n🇬🇧 https://en.wikipedia.
-	org/wiki/Easter_Monday
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-TRANSP:TRANSPARENT
-DURATION:P1DT
-END:VEVENT
-BEGIN:VEVENT
-UID:20240501-tag-der-arbeit-de@public-holidays.github.io
-SUMMARY:Tag der Arbeit
-DTSTAMP:20250101T000000Z
-DTSTART;VALUE=DATE:20240501
-DESCRIPTION:Labour Day - Gesetzlicher Feiertag in Deutschland\n\nLearn more
-	:\n🇩🇪 https://de.wikipedia.org/wiki/Tag_der_Arbeit\n🇬🇧 https://en.wikipedia.
-	org/wiki/International_Workers%27_Day
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-TRANSP:TRANSPARENT
-DURATION:P1DT
-END:VEVENT
-BEGIN:VEVENT
-UID:20240509-christi-himmelfahrt-de@public-holidays.github.io
-SUMMARY:Christi Himmelfahrt
-DTSTAMP:20250101T000000Z
-DTSTART;VALUE=DATE:20240509
-DESCRIPTION:Ascension Day - Gesetzlicher Feiertag in Deutschland\n\nLearn m
-	ore:\n🇩🇪 https://de.wikipedia.org/wiki/Christi_Himmelfahrt\n🇬🇧 https://en.wi
-	kipedia.org/wiki/Feast_of_the_Ascension
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-TRANSP:TRANSPARENT
-DURATION:P1DT
-END:VEVENT
-BEGIN:VEVENT
-UID:20240520-pfingstmontag-de@public-holidays.github.io
-SUMMARY:Pfingstmontag
-DTSTAMP:20250101T000000Z
-DTSTART;VALUE=DATE:20240520
-DESCRIPTION:Whit Monday - Gesetzlicher Feiertag in Deutschland\n\nLearn mor
-	e:\n🇩🇪 https://de.wikipedia.org/wiki/Pfingstmontag\n🇬🇧 https://en.wikipedia.
-	org/wiki/Whit_Monday
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-TRANSP:TRANSPARENT
-DURATION:P1DT
-END:VEVENT
-BEGIN:VEVENT
-UID:20241003-tag-der-deutschen-einheit-de@public-holidays.github.io
-SUMMARY:Tag der Deutschen Einheit
-DTSTAMP:20250101T000000Z
-DTSTART;VALUE=DATE:20241003
-DESCRIPTION:German Unity Day - Gesetzlicher Feiertag in Deutschland\n\nLear
-	n more:\n🇩🇪 https://de.wikipedia.org/wiki/Tag_der_Deutschen_Einheit\n🇬🇧 http
-	s://en.wikipedia.org/wiki/German_Unity_Day
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-TRANSP:TRANSPARENT
-DURATION:P1DT
-END:VEVENT
-BEGIN:VEVENT
-UID:20241031-reformationstag-de@public-holidays.github.io
-SUMMARY:Reformationstag
-DTSTAMP:20250101T000000Z
-DTSTART;VALUE=DATE:20241031
-DESCRIPTION:Reformation Day - Gesetzlicher Feiertag in Deutschland\n\nLearn
-	 more:\n🇩🇪 https://de.wikipedia.org/wiki/Reformationstag\n🇬🇧 https://en.wiki
-	pedia.org/wiki/Reformation_Day
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-TRANSP:TRANSPARENT
-DURATION:P1DT
-END:VEVENT
-BEGIN:VEVENT
-UID:20241225-erster-weihnachtstag-de@public-holidays.github.io
-SUMMARY:Erster Weihnachtstag
-DTSTAMP:20250101T000000Z
-DTSTART;VALUE=DATE:20241225
-DESCRIPTION:Christmas Day - Gesetzlicher Feiertag in Deutschland\n\nLearn m
-	ore:\n🇩🇪 https://de.wikipedia.org/wiki/Weihnachten\n🇬🇧 https://en.wikipedia.
-	org/wiki/Christmas
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-TRANSP:TRANSPARENT
-DURATION:P1DT
-END:VEVENT
-BEGIN:VEVENT
-UID:20241226-zweiter-weihnachtstag-de@public-holidays.github.io
-SUMMARY:Zweiter Weihnachtstag
-DTSTAMP:20250101T000000Z
-DTSTART;VALUE=DATE:20241226
-DESCRIPTION:Boxing Day - Gesetzlicher Feiertag in Deutschland\n\nLearn more
-	:\n🇩🇪 https://de.wikipedia.org/wiki/Zweiter_Weihnachtsfeiertag\n🇬🇧 https://e
-	n.wikipedia.org/wiki/Boxing_Day
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-TRANSP:TRANSPARENT
-DURATION:P1DT
-END:VEVENT
-BEGIN:VEVENT
 UID:20250101-neujahr-de@public-holidays.github.io
 SUMMARY:Neujahr
 DTSTAMP:20250101T000000Z
@@ -922,6 +790,138 @@ UID:20301226-zweiter-weihnachtstag-de@public-holidays.github.io
 SUMMARY:Zweiter Weihnachtstag
 DTSTAMP:20250101T000000Z
 DTSTART;VALUE=DATE:20301226
+DESCRIPTION:Boxing Day - Gesetzlicher Feiertag in Deutschland\n\nLearn more
+	:\n🇩🇪 https://de.wikipedia.org/wiki/Zweiter_Weihnachtsfeiertag\n🇬🇧 https://e
+	n.wikipedia.org/wiki/Boxing_Day
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+TRANSP:TRANSPARENT
+DURATION:P1DT
+END:VEVENT
+BEGIN:VEVENT
+UID:20310101-neujahr-de@public-holidays.github.io
+SUMMARY:Neujahr
+DTSTAMP:20250101T000000Z
+DTSTART;VALUE=DATE:20310101
+DESCRIPTION:New Year's Day - Gesetzlicher Feiertag in Deutschland\n\nLearn 
+	more:\n🇩🇪 https://de.wikipedia.org/wiki/Neujahr\n🇬🇧 https://en.wikipedia.org
+	/wiki/New_Year%27s_Day
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+TRANSP:TRANSPARENT
+DURATION:P1DT
+END:VEVENT
+BEGIN:VEVENT
+UID:20310308-internationaler-frauentag-de@public-holidays.github.io
+SUMMARY:Internationaler Frauentag
+DTSTAMP:20250101T000000Z
+DTSTART;VALUE=DATE:20310308
+DESCRIPTION:International Women's Day - Gesetzlicher Feiertag in Deutschlan
+	d\n\nLearn more:\n🇩🇪 https://de.wikipedia.org/wiki/Internationaler_Frauenta
+	g\n🇬🇧 https://en.wikipedia.org/wiki/International_Women%27s_Day
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+TRANSP:TRANSPARENT
+DURATION:P1DT
+END:VEVENT
+BEGIN:VEVENT
+UID:20310411-karfreitag-de@public-holidays.github.io
+SUMMARY:Karfreitag
+DTSTAMP:20250101T000000Z
+DTSTART;VALUE=DATE:20310411
+DESCRIPTION:Good Friday - Gesetzlicher Feiertag in Deutschland\n\nLearn mor
+	e:\n🇩🇪 https://de.wikipedia.org/wiki/Karfreitag\n🇬🇧 https://en.wikipedia.org
+	/wiki/Good_Friday
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+TRANSP:TRANSPARENT
+DURATION:P1DT
+END:VEVENT
+BEGIN:VEVENT
+UID:20310414-ostermontag-de@public-holidays.github.io
+SUMMARY:Ostermontag
+DTSTAMP:20250101T000000Z
+DTSTART;VALUE=DATE:20310414
+DESCRIPTION:Easter Monday - Gesetzlicher Feiertag in Deutschland\n\nLearn m
+	ore:\n🇩🇪 https://de.wikipedia.org/wiki/Ostermontag\n🇬🇧 https://en.wikipedia.
+	org/wiki/Easter_Monday
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+TRANSP:TRANSPARENT
+DURATION:P1DT
+END:VEVENT
+BEGIN:VEVENT
+UID:20310501-tag-der-arbeit-de@public-holidays.github.io
+SUMMARY:Tag der Arbeit
+DTSTAMP:20250101T000000Z
+DTSTART;VALUE=DATE:20310501
+DESCRIPTION:Labour Day - Gesetzlicher Feiertag in Deutschland\n\nLearn more
+	:\n🇩🇪 https://de.wikipedia.org/wiki/Tag_der_Arbeit\n🇬🇧 https://en.wikipedia.
+	org/wiki/International_Workers%27_Day
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+TRANSP:TRANSPARENT
+DURATION:P1DT
+END:VEVENT
+BEGIN:VEVENT
+UID:20310522-christi-himmelfahrt-de@public-holidays.github.io
+SUMMARY:Christi Himmelfahrt
+DTSTAMP:20250101T000000Z
+DTSTART;VALUE=DATE:20310522
+DESCRIPTION:Ascension Day - Gesetzlicher Feiertag in Deutschland\n\nLearn m
+	ore:\n🇩🇪 https://de.wikipedia.org/wiki/Christi_Himmelfahrt\n🇬🇧 https://en.wi
+	kipedia.org/wiki/Feast_of_the_Ascension
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+TRANSP:TRANSPARENT
+DURATION:P1DT
+END:VEVENT
+BEGIN:VEVENT
+UID:20310602-pfingstmontag-de@public-holidays.github.io
+SUMMARY:Pfingstmontag
+DTSTAMP:20250101T000000Z
+DTSTART;VALUE=DATE:20310602
+DESCRIPTION:Whit Monday - Gesetzlicher Feiertag in Deutschland\n\nLearn mor
+	e:\n🇩🇪 https://de.wikipedia.org/wiki/Pfingstmontag\n🇬🇧 https://en.wikipedia.
+	org/wiki/Whit_Monday
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+TRANSP:TRANSPARENT
+DURATION:P1DT
+END:VEVENT
+BEGIN:VEVENT
+UID:20311003-tag-der-deutschen-einheit-de@public-holidays.github.io
+SUMMARY:Tag der Deutschen Einheit
+DTSTAMP:20250101T000000Z
+DTSTART;VALUE=DATE:20311003
+DESCRIPTION:German Unity Day - Gesetzlicher Feiertag in Deutschland\n\nLear
+	n more:\n🇩🇪 https://de.wikipedia.org/wiki/Tag_der_Deutschen_Einheit\n🇬🇧 http
+	s://en.wikipedia.org/wiki/German_Unity_Day
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+TRANSP:TRANSPARENT
+DURATION:P1DT
+END:VEVENT
+BEGIN:VEVENT
+UID:20311031-reformationstag-de@public-holidays.github.io
+SUMMARY:Reformationstag
+DTSTAMP:20250101T000000Z
+DTSTART;VALUE=DATE:20311031
+DESCRIPTION:Reformation Day - Gesetzlicher Feiertag in Deutschland\n\nLearn
+	 more:\n🇩🇪 https://de.wikipedia.org/wiki/Reformationstag\n🇬🇧 https://en.wiki
+	pedia.org/wiki/Reformation_Day
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+TRANSP:TRANSPARENT
+DURATION:P1DT
+END:VEVENT
+BEGIN:VEVENT
+UID:20311225-erster-weihnachtstag-de@public-holidays.github.io
+SUMMARY:Erster Weihnachtstag
+DTSTAMP:20250101T000000Z
+DTSTART;VALUE=DATE:20311225
+DESCRIPTION:Christmas Day - Gesetzlicher Feiertag in Deutschland\n\nLearn m
+	ore:\n🇩🇪 https://de.wikipedia.org/wiki/Weihnachten\n🇬🇧 https://en.wikipedia.
+	org/wiki/Christmas
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+TRANSP:TRANSPARENT
+DURATION:P1DT
+END:VEVENT
+BEGIN:VEVENT
+UID:20311226-zweiter-weihnachtstag-de@public-holidays.github.io
+SUMMARY:Zweiter Weihnachtstag
+DTSTAMP:20250101T000000Z
+DTSTART;VALUE=DATE:20311226
 DESCRIPTION:Boxing Day - Gesetzlicher Feiertag in Deutschland\n\nLearn more
 	:\n🇩🇪 https://de.wikipedia.org/wiki/Zweiter_Weihnachtsfeiertag\n🇬🇧 https://e
 	n.wikipedia.org/wiki/Boxing_Day

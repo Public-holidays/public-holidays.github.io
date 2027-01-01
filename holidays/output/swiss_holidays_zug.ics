@@ -6,174 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:Schweizer Feiertage - Zug
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:20240101-neujahr-ch@public-holidays.github.io
-SUMMARY:Neujahr
-DTSTAMP:20250101T000000Z
-DTSTART;VALUE=DATE:20240101
-DESCRIPTION:New Year's Day - Gesetzlicher Feiertag in der Schweiz\n\nLearn 
-	more:\n🇩🇪 https://de.wikipedia.org/wiki/Neujahr\n🇬🇧 https://en.wikipedia.org
-	/wiki/New_Year%27s_Day
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-TRANSP:TRANSPARENT
-DURATION:P1DT
-END:VEVENT
-BEGIN:VEVENT
-UID:20240102-berchtoldstag-ch@public-holidays.github.io
-SUMMARY:Berchtoldstag
-DTSTAMP:20250101T000000Z
-DTSTART;VALUE=DATE:20240102
-DESCRIPTION:Berchtold's Day - Gesetzlicher Feiertag in der Schweiz\n\nLearn
-	 more:\n🇩🇪 https://de.wikipedia.org/wiki/Berchtoldstag\n🇬🇧 https://en.wikipe
-	dia.org/wiki/Berchtold%27s_Day
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-TRANSP:TRANSPARENT
-DURATION:P1DT
-END:VEVENT
-BEGIN:VEVENT
-UID:20240319-josefstag-ch@public-holidays.github.io
-SUMMARY:Josefstag
-DTSTAMP:20250101T000000Z
-DTSTART;VALUE=DATE:20240319
-DESCRIPTION:Saint Joseph's Day - Gesetzlicher Feiertag in der Schweiz\n\nLe
-	arn more:\n🇩🇪 https://de.wikipedia.org/wiki/Josefstag\n🇬🇧 https://en.wikiped
-	ia.org/wiki/Saint_Joseph%27s_Day
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-TRANSP:TRANSPARENT
-DURATION:P1DT
-END:VEVENT
-BEGIN:VEVENT
-UID:20240329-karfreitag-ch@public-holidays.github.io
-SUMMARY:Karfreitag
-DTSTAMP:20250101T000000Z
-DTSTART;VALUE=DATE:20240329
-DESCRIPTION:Good Friday - Gesetzlicher Feiertag in der Schweiz\n\nLearn mor
-	e:\n🇩🇪 https://de.wikipedia.org/wiki/Karfreitag\n🇬🇧 https://en.wikipedia.org
-	/wiki/Good_Friday
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-TRANSP:TRANSPARENT
-DURATION:P1DT
-END:VEVENT
-BEGIN:VEVENT
-UID:20240401-ostermontag-ch@public-holidays.github.io
-SUMMARY:Ostermontag
-DTSTAMP:20250101T000000Z
-DTSTART;VALUE=DATE:20240401
-DESCRIPTION:Easter Monday - Gesetzlicher Feiertag in der Schweiz\n\nLearn m
-	ore:\n🇩🇪 https://de.wikipedia.org/wiki/Ostermontag\n🇬🇧 https://en.wikipedia.
-	org/wiki/Easter_Monday
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-TRANSP:TRANSPARENT
-DURATION:P1DT
-END:VEVENT
-BEGIN:VEVENT
-UID:20240509-christi-himmelfahrt-ch@public-holidays.github.io
-SUMMARY:Christi Himmelfahrt
-DTSTAMP:20250101T000000Z
-DTSTART;VALUE=DATE:20240509
-DESCRIPTION:Ascension Day - Gesetzlicher Feiertag in der Schweiz\n\nLearn m
-	ore:\n🇩🇪 https://de.wikipedia.org/wiki/Christi_Himmelfahrt\n🇬🇧 https://en.wi
-	kipedia.org/wiki/Feast_of_the_Ascension
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-TRANSP:TRANSPARENT
-DURATION:P1DT
-END:VEVENT
-BEGIN:VEVENT
-UID:20240520-pfingstmontag-ch@public-holidays.github.io
-SUMMARY:Pfingstmontag
-DTSTAMP:20250101T000000Z
-DTSTART;VALUE=DATE:20240520
-DESCRIPTION:Whit Monday - Gesetzlicher Feiertag in der Schweiz\n\nLearn mor
-	e:\n🇩🇪 https://de.wikipedia.org/wiki/Pfingstmontag\n🇬🇧 https://en.wikipedia.
-	org/wiki/Whit_Monday
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-TRANSP:TRANSPARENT
-DURATION:P1DT
-END:VEVENT
-BEGIN:VEVENT
-UID:20240530-fronleichnam-ch@public-holidays.github.io
-SUMMARY:Fronleichnam
-DTSTAMP:20250101T000000Z
-DTSTART;VALUE=DATE:20240530
-DESCRIPTION:Corpus Christi - Gesetzlicher Feiertag in der Schweiz\n\nLearn 
-	more:\n🇩🇪 https://de.wikipedia.org/wiki/Fronleichnam\n🇬🇧 https://en.wikipedi
-	a.org/wiki/Corpus_Christi_(feast)
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-TRANSP:TRANSPARENT
-DURATION:P1DT
-END:VEVENT
-BEGIN:VEVENT
-UID:20240801-bundesfeiertag-ch@public-holidays.github.io
-SUMMARY:Bundesfeiertag
-DTSTAMP:20250101T000000Z
-DTSTART;VALUE=DATE:20240801
-DESCRIPTION:Swiss National Day - Gesetzlicher Feiertag in der Schweiz\n\nLe
-	arn more:\n🇩🇪 https://de.wikipedia.org/wiki/Bundesfeiertag\n🇬🇧 https://en.wi
-	kipedia.org/wiki/Swiss_National_Day
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-TRANSP:TRANSPARENT
-DURATION:P1DT
-END:VEVENT
-BEGIN:VEVENT
-UID:20240815-maria-himmelfahrt-ch@public-holidays.github.io
-SUMMARY:Mariä Himmelfahrt
-DTSTAMP:20250101T000000Z
-DTSTART;VALUE=DATE:20240815
-DESCRIPTION:Assumption of Mary - Gesetzlicher Feiertag in der Schweiz\n\nLe
-	arn more:\n🇩🇪 https://de.wikipedia.org/wiki/Mari%C3%A4_Aufnahme_in_den_Himm
-	el\n🇬🇧 https://en.wikipedia.org/wiki/Assumption_of_Mary
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-TRANSP:TRANSPARENT
-DURATION:P1DT
-END:VEVENT
-BEGIN:VEVENT
-UID:20241101-allerheiligen-ch@public-holidays.github.io
-SUMMARY:Allerheiligen
-DTSTAMP:20250101T000000Z
-DTSTART;VALUE=DATE:20241101
-DESCRIPTION:All Saints' Day - Gesetzlicher Feiertag in der Schweiz\n\nLearn
-	 more:\n🇩🇪 https://de.wikipedia.org/wiki/Allerheiligen\n🇬🇧 https://en.wikipe
-	dia.org/wiki/All_Saints%27_Day
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-TRANSP:TRANSPARENT
-DURATION:P1DT
-END:VEVENT
-BEGIN:VEVENT
-UID:20241208-maria-empfangnis-ch@public-holidays.github.io
-SUMMARY:Mariä Empfängnis
-DTSTAMP:20250101T000000Z
-DTSTART;VALUE=DATE:20241208
-DESCRIPTION:Immaculate Conception - Gesetzlicher Feiertag in der Schweiz\n\
-	nLearn more:\n🇩🇪 https://de.wikipedia.org/wiki/Mari%C3%A4_Empf%C3%A4ngnis\n
-	🇬🇧 https://en.wikipedia.org/wiki/Immaculate_Conception
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-TRANSP:TRANSPARENT
-DURATION:P1DT
-END:VEVENT
-BEGIN:VEVENT
-UID:20241225-erster-weihnachtstag-ch@public-holidays.github.io
-SUMMARY:Erster Weihnachtstag
-DTSTAMP:20250101T000000Z
-DTSTART;VALUE=DATE:20241225
-DESCRIPTION:Christmas Day - Gesetzlicher Feiertag in der Schweiz\n\nLearn m
-	ore:\n🇩🇪 https://de.wikipedia.org/wiki/Weihnachten\n🇬🇧 https://en.wikipedia.
-	org/wiki/Christmas
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-TRANSP:TRANSPARENT
-DURATION:P1DT
-END:VEVENT
-BEGIN:VEVENT
-UID:20241226-zweiter-weihnachtstag-ch@public-holidays.github.io
-SUMMARY:Zweiter Weihnachtstag
-DTSTAMP:20250101T000000Z
-DTSTART;VALUE=DATE:20241226
-DESCRIPTION:Boxing Day - Gesetzlicher Feiertag in der Schweiz\n\nLearn more
-	:\n🇩🇪 https://de.wikipedia.org/wiki/Zweiter_Weihnachtsfeiertag\n🇬🇧 https://e
-	n.wikipedia.org/wiki/Boxing_Day
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-TRANSP:TRANSPARENT
-DURATION:P1DT
-END:VEVENT
-BEGIN:VEVENT
 UID:20250101-neujahr-ch@public-holidays.github.io
 SUMMARY:Neujahr
 DTSTAMP:20250101T000000Z
@@ -1174,6 +1006,174 @@ UID:20301226-zweiter-weihnachtstag-ch@public-holidays.github.io
 SUMMARY:Zweiter Weihnachtstag
 DTSTAMP:20250101T000000Z
 DTSTART;VALUE=DATE:20301226
+DESCRIPTION:Boxing Day - Gesetzlicher Feiertag in der Schweiz\n\nLearn more
+	:\n🇩🇪 https://de.wikipedia.org/wiki/Zweiter_Weihnachtsfeiertag\n🇬🇧 https://e
+	n.wikipedia.org/wiki/Boxing_Day
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+TRANSP:TRANSPARENT
+DURATION:P1DT
+END:VEVENT
+BEGIN:VEVENT
+UID:20310101-neujahr-ch@public-holidays.github.io
+SUMMARY:Neujahr
+DTSTAMP:20250101T000000Z
+DTSTART;VALUE=DATE:20310101
+DESCRIPTION:New Year's Day - Gesetzlicher Feiertag in der Schweiz\n\nLearn 
+	more:\n🇩🇪 https://de.wikipedia.org/wiki/Neujahr\n🇬🇧 https://en.wikipedia.org
+	/wiki/New_Year%27s_Day
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+TRANSP:TRANSPARENT
+DURATION:P1DT
+END:VEVENT
+BEGIN:VEVENT
+UID:20310102-berchtoldstag-ch@public-holidays.github.io
+SUMMARY:Berchtoldstag
+DTSTAMP:20250101T000000Z
+DTSTART;VALUE=DATE:20310102
+DESCRIPTION:Berchtold's Day - Gesetzlicher Feiertag in der Schweiz\n\nLearn
+	 more:\n🇩🇪 https://de.wikipedia.org/wiki/Berchtoldstag\n🇬🇧 https://en.wikipe
+	dia.org/wiki/Berchtold%27s_Day
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+TRANSP:TRANSPARENT
+DURATION:P1DT
+END:VEVENT
+BEGIN:VEVENT
+UID:20310319-josefstag-ch@public-holidays.github.io
+SUMMARY:Josefstag
+DTSTAMP:20250101T000000Z
+DTSTART;VALUE=DATE:20310319
+DESCRIPTION:Saint Joseph's Day - Gesetzlicher Feiertag in der Schweiz\n\nLe
+	arn more:\n🇩🇪 https://de.wikipedia.org/wiki/Josefstag\n🇬🇧 https://en.wikiped
+	ia.org/wiki/Saint_Joseph%27s_Day
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+TRANSP:TRANSPARENT
+DURATION:P1DT
+END:VEVENT
+BEGIN:VEVENT
+UID:20310411-karfreitag-ch@public-holidays.github.io
+SUMMARY:Karfreitag
+DTSTAMP:20250101T000000Z
+DTSTART;VALUE=DATE:20310411
+DESCRIPTION:Good Friday - Gesetzlicher Feiertag in der Schweiz\n\nLearn mor
+	e:\n🇩🇪 https://de.wikipedia.org/wiki/Karfreitag\n🇬🇧 https://en.wikipedia.org
+	/wiki/Good_Friday
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+TRANSP:TRANSPARENT
+DURATION:P1DT
+END:VEVENT
+BEGIN:VEVENT
+UID:20310414-ostermontag-ch@public-holidays.github.io
+SUMMARY:Ostermontag
+DTSTAMP:20250101T000000Z
+DTSTART;VALUE=DATE:20310414
+DESCRIPTION:Easter Monday - Gesetzlicher Feiertag in der Schweiz\n\nLearn m
+	ore:\n🇩🇪 https://de.wikipedia.org/wiki/Ostermontag\n🇬🇧 https://en.wikipedia.
+	org/wiki/Easter_Monday
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+TRANSP:TRANSPARENT
+DURATION:P1DT
+END:VEVENT
+BEGIN:VEVENT
+UID:20310522-christi-himmelfahrt-ch@public-holidays.github.io
+SUMMARY:Christi Himmelfahrt
+DTSTAMP:20250101T000000Z
+DTSTART;VALUE=DATE:20310522
+DESCRIPTION:Ascension Day - Gesetzlicher Feiertag in der Schweiz\n\nLearn m
+	ore:\n🇩🇪 https://de.wikipedia.org/wiki/Christi_Himmelfahrt\n🇬🇧 https://en.wi
+	kipedia.org/wiki/Feast_of_the_Ascension
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+TRANSP:TRANSPARENT
+DURATION:P1DT
+END:VEVENT
+BEGIN:VEVENT
+UID:20310602-pfingstmontag-ch@public-holidays.github.io
+SUMMARY:Pfingstmontag
+DTSTAMP:20250101T000000Z
+DTSTART;VALUE=DATE:20310602
+DESCRIPTION:Whit Monday - Gesetzlicher Feiertag in der Schweiz\n\nLearn mor
+	e:\n🇩🇪 https://de.wikipedia.org/wiki/Pfingstmontag\n🇬🇧 https://en.wikipedia.
+	org/wiki/Whit_Monday
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+TRANSP:TRANSPARENT
+DURATION:P1DT
+END:VEVENT
+BEGIN:VEVENT
+UID:20310612-fronleichnam-ch@public-holidays.github.io
+SUMMARY:Fronleichnam
+DTSTAMP:20250101T000000Z
+DTSTART;VALUE=DATE:20310612
+DESCRIPTION:Corpus Christi - Gesetzlicher Feiertag in der Schweiz\n\nLearn 
+	more:\n🇩🇪 https://de.wikipedia.org/wiki/Fronleichnam\n🇬🇧 https://en.wikipedi
+	a.org/wiki/Corpus_Christi_(feast)
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+TRANSP:TRANSPARENT
+DURATION:P1DT
+END:VEVENT
+BEGIN:VEVENT
+UID:20310801-bundesfeiertag-ch@public-holidays.github.io
+SUMMARY:Bundesfeiertag
+DTSTAMP:20250101T000000Z
+DTSTART;VALUE=DATE:20310801
+DESCRIPTION:Swiss National Day - Gesetzlicher Feiertag in der Schweiz\n\nLe
+	arn more:\n🇩🇪 https://de.wikipedia.org/wiki/Bundesfeiertag\n🇬🇧 https://en.wi
+	kipedia.org/wiki/Swiss_National_Day
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+TRANSP:TRANSPARENT
+DURATION:P1DT
+END:VEVENT
+BEGIN:VEVENT
+UID:20310815-maria-himmelfahrt-ch@public-holidays.github.io
+SUMMARY:Mariä Himmelfahrt
+DTSTAMP:20250101T000000Z
+DTSTART;VALUE=DATE:20310815
+DESCRIPTION:Assumption of Mary - Gesetzlicher Feiertag in der Schweiz\n\nLe
+	arn more:\n🇩🇪 https://de.wikipedia.org/wiki/Mari%C3%A4_Aufnahme_in_den_Himm
+	el\n🇬🇧 https://en.wikipedia.org/wiki/Assumption_of_Mary
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+TRANSP:TRANSPARENT
+DURATION:P1DT
+END:VEVENT
+BEGIN:VEVENT
+UID:20311101-allerheiligen-ch@public-holidays.github.io
+SUMMARY:Allerheiligen
+DTSTAMP:20250101T000000Z
+DTSTART;VALUE=DATE:20311101
+DESCRIPTION:All Saints' Day - Gesetzlicher Feiertag in der Schweiz\n\nLearn
+	 more:\n🇩🇪 https://de.wikipedia.org/wiki/Allerheiligen\n🇬🇧 https://en.wikipe
+	dia.org/wiki/All_Saints%27_Day
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+TRANSP:TRANSPARENT
+DURATION:P1DT
+END:VEVENT
+BEGIN:VEVENT
+UID:20311208-maria-empfangnis-ch@public-holidays.github.io
+SUMMARY:Mariä Empfängnis
+DTSTAMP:20250101T000000Z
+DTSTART;VALUE=DATE:20311208
+DESCRIPTION:Immaculate Conception - Gesetzlicher Feiertag in der Schweiz\n\
+	nLearn more:\n🇩🇪 https://de.wikipedia.org/wiki/Mari%C3%A4_Empf%C3%A4ngnis\n
+	🇬🇧 https://en.wikipedia.org/wiki/Immaculate_Conception
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+TRANSP:TRANSPARENT
+DURATION:P1DT
+END:VEVENT
+BEGIN:VEVENT
+UID:20311225-erster-weihnachtstag-ch@public-holidays.github.io
+SUMMARY:Erster Weihnachtstag
+DTSTAMP:20250101T000000Z
+DTSTART;VALUE=DATE:20311225
+DESCRIPTION:Christmas Day - Gesetzlicher Feiertag in der Schweiz\n\nLearn m
+	ore:\n🇩🇪 https://de.wikipedia.org/wiki/Weihnachten\n🇬🇧 https://en.wikipedia.
+	org/wiki/Christmas
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+TRANSP:TRANSPARENT
+DURATION:P1DT
+END:VEVENT
+BEGIN:VEVENT
+UID:20311226-zweiter-weihnachtstag-ch@public-holidays.github.io
+SUMMARY:Zweiter Weihnachtstag
+DTSTAMP:20250101T000000Z
+DTSTART;VALUE=DATE:20311226
 DESCRIPTION:Boxing Day - Gesetzlicher Feiertag in der Schweiz\n\nLearn more
 	:\n🇩🇪 https://de.wikipedia.org/wiki/Zweiter_Weihnachtsfeiertag\n🇬🇧 https://e
 	n.wikipedia.org/wiki/Boxing_Day
